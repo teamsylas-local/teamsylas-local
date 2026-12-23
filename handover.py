@@ -1,3 +1,6 @@
+# Copyright 2026 Team Sylas
+# SPDX-License-Identifier: Apache-2.0
+
 import random
 import sys
 from datetime import date
