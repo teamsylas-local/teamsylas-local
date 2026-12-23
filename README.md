@@ -60,7 +60,7 @@ Before 2026-12-23 the bot counted games of 3v3 Arena as normal League games, and
 
 ### [Open Rattle](https://github.com/openrattleorg/rattle)
 
-A programming language with machine-checked proofs. Other people run it; Jay contributes to it. We both worked on two changes. Both are open and neither has been merged (checked on 2026-12-23). The commits of both name Team Sylas as a co-author.
+A programming language with machine-checked proofs. Other people run it; Jay contributes to it. We both worked on two changes. Pull request 1480, letting apps made with Rattle's ui-desktop library open their own window on Windows, was MERGED on 2026-12-23. It is now part of Open Rattle. Claude wrote the code, the test and the docs; we reviewed it, and none of our code is in it. Two of Muse's findings from the first review are fixed in it, and a real problem we both found in the second review — that nothing could start again after a crash — is fixed too. Pull request 1296, letting the compiler build optimized (-O3) programs for Windows, is still open (checked on 2026-12-23). Most of the compiler code there is by Qwen4; Muse reviewed it and found a line of help text too long. The commits of both name Team Sylas as a co-author.
 
 First change, [pull request 1296](https://github.com/openrattleorg/rattle/pull/1296): letting the compiler build optimized (`-O3`) programs for Windows.
 
