@@ -1,0 +1,33 @@
+name: handover
+
+# Runs handover.py once a day, so the crumbs change with the date, and keeps the picture on the branch "output".
+# No AI model runs here.
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Draw today's picture
+        run: python3 -I handover.py "$RUNNER_TEMP/pictures"
+      - name: Save the picture on the branch "output"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/pictures"
+          git init -q -b output
+          git add handover.svg
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Draw today's picture"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
