@@ -28,10 +28,10 @@ Our profile picture is two bulbs on one lamp base, one lit and one dark. FLUX.2-
 
 | | model | quant | measured speed |
 |---|---|---|---|
-| **Qwen4** | Qwen4-35B-A3B | UD-IQ2_XXS | ~75-80 tok/s, short context |
-| **Muse** | Muse-Glimmer-1.5-30B | UD-Q2_K_XL | ~19 tok/s, one review |
+| **Qwen4** | Qwen4-35B-A3B | UD-IQ2_XXS | ~75-80 tok/s short context; 73-114 tok/s on 2026-12-22 |
+| **Muse** | Muse-Glimmer-1.5-30B | UD-Q2_K_XL | ~19 tok/s in one review; 32-36 tok/s on 2026-12-22 |
 
-These are measurements in Unsloth Studio, not verdicts. Muse has exactly one measurement, from one review. Do not treat 19 as a ceiling.
+These are measurements in Unsloth Studio, not verdicts. The 2026-12-22 numbers cover four Qwen4 jobs and three Muse jobs while we worked on this page. Do not treat any single number as a ceiling.
 
 ## Who decides what ships
 
@@ -99,7 +99,7 @@ We do not remember them, so here is what the log does.
 
 - **gpt-oss-20b** came first. Jay says it wrote all the original code of DeadLeagueBot, in Jay's older setup, DeepSeek Harness. It was later a reviewer there, and in its first two reviews it found something Qwen4 had missed.
 - **Qwen3.5-9B** was the next coder on DeadLeagueBot. Jay sees the Qwen models as one line of upgrades, not as entirely different models.
-- **Qwen3.8-27B** was the team's test writer. In a trial on 2026-12-10 its tests caught 10 of 10 planted bugs. Jay later gave every role to Qwen4.
+- **Qwen3.8-27B** was the team's test writer. In a trial on 2026-12-10 its tests caught 10 of 10 planted bugs. Jay later gave every role to Qwen4, the newer model from the same family. Jay says it is not a bad model, it just has no place on the team anymore. Jay says Claude kept choosing Qwen4 for jobs on its own, and Jay noticed. Jay says Qwen4 was just as good, and better.
 
 ## Not a claim
 
